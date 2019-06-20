@@ -9,7 +9,7 @@ Welcome to the wfsl wiki!
 EPAM Cloud (обсудить с Сашей Наумовым)
 
 ## Навигация
-[Схема БД](https://github.com/Trayfan/wfsl/wiki/)
+[Схема БД](https://github.com/Trayfan/wfsl/wiki/Схема-БД)
 
 [Репозиторий](https://github.com/Trayfan/wfsl/)
 
