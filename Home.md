@@ -10,7 +10,10 @@ EPAM Cloud (обсудить с Сашей Наумовым)
 
 ## Навигация
 [Схема БД](https://github.com/Trayfan/wfsl/wiki/)
+
 [Репозиторий](https://github.com/Trayfan/wfsl/)
+
 [Kanban board](https://github.com/Trayfan/wfsl/projects/1)
+
 [Task manager](https://github.com/Trayfan/wfsl/issues)
 
