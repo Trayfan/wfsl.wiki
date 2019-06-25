@@ -3,7 +3,7 @@ Welcome to the wfsl wiki!
 ## Используемые технологии
 * Python
 * Django
-* MS SQL
+* MySQL
 
 ## Хостинг
 EPAM Cloud (обсудить с Сашей Наумовым)
